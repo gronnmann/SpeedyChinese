@@ -353,9 +353,8 @@ Install uv — see [Installation Step 1](#step-1--install-python-and-uv).
 - [pypinyin](https://github.com/mozillazg/python-pinyin) — local pinyin romanisation
 - [edge-tts](https://github.com/rany2/edge-tts) — free Microsoft Edge neural TTS
 - [genanki](https://github.com/kerrickstaley/genanki) — programmatic Anki deck generation
-- [OpenRouter](https://openrouter.ai) — unified API for multiple LLM providers
-- [HanTales](https://github.com/yourusername/HanTales) — HSK word lists and grammar data
-
+- `@spageen` at Discord for the idea
+  
 ---
 
 License: GPLv3
